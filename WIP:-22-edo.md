@@ -47,28 +47,32 @@ My code can produce:
 * 5 notes
 * * Orwell[5] - 55255
 * * Superpyth[5] - pentatonic - 45454
-* * ? - (4, 4, 4, 4, 6)
-* * ? - (2, 6, 2, 6, 6)
+* * ? - (4, 4, 4, 4, 6) (this is from 11 edo)
+* * ? - (2, 6, 2, 6, 6) (this is from 11 edo)
 * 7 notes
 * * Porcupine[7] - 3334333
-* * ? - (2, 2, 2, 6, 2, 2, 6)
+* * Superpyth[7] - diatonic - 4144414
+* * ? - (2, 2, 2, 6, 2, 2, 6) (this is from 11 edo)
+* 8 notes
+* * Porcupine[8] - 33333331
 * 9 notes
 * * Orwell[9] - 232323232
-* * ? - (2, 2, 2, 2, 2, 2, 2, 4, 4)
+* * ? - (2, 2, 2, 2, 2, 2, 2, 4, 4) (this is from 11 edo)
+* 13 notes
+* * Orwell[13] - 212 212 2 212 212
 
-more:
-(2, 4, 4, 4, 4, 4)
-(1, 4, 4, 1, 4, 4, 4)
-(2, 2, 2, 4, 4, 4, 4)
-(2, 4, 2, 4, 2, 4, 4)
-(1, 3, 3, 3, 3, 3, 3, 3)
-(2, 2, 2, 2, 2, 4, 4, 4)
-(2, 2, 2, 4, 2, 4, 2, 4)
-(2, 2, 4, 2, 2, 4, 2, 4)
-(2, 2, 2, 2, 2, 2, 2, 2, 6)
-(2, 2, 2, 2, 2, 2, 4, 2, 4)
-(2, 2, 2, 2, 2, 4, 2, 2, 4)
-(2, 2, 2, 2, 4, 2, 2, 2, 4)
-(2, 2, 2, 2, 2, 2, 2, 2, 2, 4)
-(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2)
-(1, 2, 2, 1, 2, 2, 1, 2, 2, 1, 2, 2, 2)
+more (all of them are from 11 edo):
+* * (2, 4, 4, 4, 4, 4) (this is from 11 edo)
+* * (2, 2, 2, 4, 4, 4, 4) (this is from 11 edo)
+* * (2, 4, 2, 4, 2, 4, 4) (this is from 11 edo)
+* * (2, 2, 2, 2, 2, 4, 4, 4) (this is from 11 edo)
+* * (2, 2, 2, 4, 2, 4, 2, 4) (this is from 11 edo)
+* * (2, 2, 4, 2, 2, 4, 2, 4) (this is from 11 edo)
+* * (2, 2, 2, 2, 2, 2, 2, 2, 6) (this is from 11 edo)
+* * (2, 2, 2, 2, 2, 2, 4, 2, 4) (this is from 11 edo)
+* * (2, 2, 2, 2, 2, 4, 2, 2, 4) (this is from 11 edo)
+* * (2, 2, 2, 2, 4, 2, 2, 2, 4) (this is from 11 edo)
+* * (2, 2, 2, 2, 2, 2, 2, 2, 2, 4) (this is from 11 edo)
+* * (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2) (this is from 11 edo)
+
+So, basically the code can produce almost all of useful scales, except for Pajara.
