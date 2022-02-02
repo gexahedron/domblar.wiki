@@ -47,32 +47,33 @@ My code can produce:
 * 5 notes
 * * Orwell[5] - 55255
 * * Superpyth[5] - pentatonic - 45454
-* * ? - (4, 4, 4, 4, 6) (this is from 11 edo)
-* * ? - (2, 6, 2, 6, 6) (this is from 11 edo)
 * 7 notes
 * * Porcupine[7] - 3334333
 * * Superpyth[7] - diatonic - 4144414
-* * ? - (2, 2, 2, 6, 2, 2, 6) (this is from 11 edo)
 * 8 notes
 * * Porcupine[8] - 33333331
 * 9 notes
 * * Orwell[9] - 232323232
-* * ? - (2, 2, 2, 2, 2, 2, 2, 4, 4) (this is from 11 edo)
 * 13 notes
-* * Orwell[13] - 212 212 2 212 212
+* * Orwell[13] - 2122122212212
 
 more (all of them are from 11 edo):
-* * (2, 4, 4, 4, 4, 4) (this is from 11 edo)
-* * (2, 2, 2, 4, 4, 4, 4) (this is from 11 edo)
-* * (2, 4, 2, 4, 2, 4, 4) (this is from 11 edo)
-* * (2, 2, 2, 2, 2, 4, 4, 4) (this is from 11 edo)
-* * (2, 2, 2, 4, 2, 4, 2, 4) (this is from 11 edo)
-* * (2, 2, 4, 2, 2, 4, 2, 4) (this is from 11 edo)
-* * (2, 2, 2, 2, 2, 2, 2, 2, 6) (this is from 11 edo)
-* * (2, 2, 2, 2, 2, 2, 4, 2, 4) (this is from 11 edo)
-* * (2, 2, 2, 2, 2, 4, 2, 2, 4) (this is from 11 edo)
-* * (2, 2, 2, 2, 4, 2, 2, 2, 4) (this is from 11 edo)
-* * (2, 2, 2, 2, 2, 2, 2, 2, 2, 4) (this is from 11 edo)
-* * (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2) (this is from 11 edo)
+* * (2, 6, 2, 6, 6) - https://en.xen.wiki/w/3L_2s
+* * machine[5] - (4, 4, 4, 4, 6)
+* * machine[6] - (2, 4, 4, 4, 4, 4)
+* * (2, 2, 2, 4, 4, 4, 4)
+* * joan[7] - (2, 2, 2, 6, 2, 2, 6) - https://en.xen.wiki/w/2L_5s (antidiatonic)
+* * orgone[7] - (2, 4, 2, 4, 2, 4, 4)
+* * (2, 2, 2, 2, 2, 4, 4, 4)
+* * (2, 2, 2, 4, 2, 4, 2, 4)
+* * (2, 2, 4, 2, 2, 4, 2, 4) - https://en.xen.wiki/w/3L_5s
+* * (2, 2, 2, 2, 2, 2, 2, 2, 6) (pathological (?))
+* * (2, 2, 2, 2, 2, 2, 2, 4, 4)
+* * (2, 2, 2, 2, 2, 2, 4, 2, 4)
+* * (2, 2, 2, 2, 2, 4, 2, 2, 4)
+* * joan[9] - (2, 2, 2, 2, 4, 2, 2, 2, 4) - https://en.xen.wiki/w/2L_7s (joanatonic)
+* * (2, 2, 2, 2, 2, 2, 2, 2, 2, 4) (pathological (?))
+* * 11 edo - (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2)
+* * https://en.xen.wiki/w/11edo_modes
 
 So, basically the code can produce almost all of useful scales, except for Pajara.
