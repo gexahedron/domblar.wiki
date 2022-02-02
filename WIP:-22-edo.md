@@ -40,3 +40,16 @@ https://en.xen.wiki/w/Superpyth
 some music for inspiration maybe
 Sevish - Starfish - https://www.youtube.com/watch?v=Z0seAc_Snk4
 ...
+
+
+
+My code can produce:
+Orwell[5] - 55255
+Superpyth[5] - pentatonic - 45454
+? - 6, 4, 4, 4, 4
+
+Porcupine[7] - 3334333
+? - 2, 2, 2, 6, 2, 2, 6
+
+Orwell[9] - 232323232
+? - 2, 2, 2, 2, 2, 2, 2, 4, 4
