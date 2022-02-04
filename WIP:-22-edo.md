@@ -88,3 +88,6 @@ more (all of them are from 11 edo):
 * * https://en.xen.wiki/w/11edo_modes
 
 So, the code can produce all of useful scales
+
+TODO:
+* how do I actually use this?
