@@ -92,3 +92,5 @@ So, the code can produce all of useful scales
 
 TODO:
 * how do I actually use this?
+* * закодить гармонии надо
+* * и глянуть прогрессии аккордов
