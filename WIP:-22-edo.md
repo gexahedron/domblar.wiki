@@ -47,13 +47,24 @@ My code can produce:
 * 5 notes
 * * Orwell[5] - 55255
 * * Superpyth[5] - pentatonic - 45454
+* 6 notes
+* * Doublewide[6] - 551551
+* * Hedgehog[6] - 353353
+* * Astrology[6] - 434434
 * 7 notes
 * * Porcupine[7] - 3334333
 * * Superpyth[7] - diatonic - 4144414
 * 8 notes
 * * Porcupine[8] - 33333331
+* * Hedgehog[8] - 33323332
+* * ? - (2, 2, 2, 5, 2, 2, 2, 5)
 * 9 notes
 * * Orwell[9] - 232323232
+* 10 notes
+* * Pajara[10] - symmetric decatonic - 2232222322
+* * Astrology[10] - 3131331313
+* 12 notes
+* * Pajara[12] - 222221222221
 * 13 notes
 * * Orwell[13] - 2122122212212
 
@@ -76,4 +87,4 @@ more (all of them are from 11 edo):
 * * 11 edo - (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2)
 * * https://en.xen.wiki/w/11edo_modes
 
-So, basically the code can produce almost all of useful scales, except for Pajara.
+So, the code can produce all of useful scales
