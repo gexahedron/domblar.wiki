@@ -59,7 +59,7 @@ My code can produce:
 * 8 notes
 * * Porcupine[8] - 33333331
 * * Hedgehog[8] - 33323332
-* * ? - (2, 2, 2, 5, 2, 2, 2, 5)
+* * Pajara[8] - (2, 2, 2, 5, 2, 2, 2, 5)
 * 9 notes
 * * Orwell[9] - 232323232
 * 10 notes
