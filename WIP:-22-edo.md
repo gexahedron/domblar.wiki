@@ -38,8 +38,9 @@ https://en.xen.wiki/w/Superpyth
 ...
 
 some music for inspiration maybe
-Sevish - Starfish - https://www.youtube.com/watch?v=Z0seAc_Snk4
-jollybard - porcupine
+* Sevish - Starfish - https://www.youtube.com/watch?v=Z0seAc_Snk4
+* jollybard - porcupine - https://jollybard.bandcamp.com/track/porcupine
+* qantuum live - Trippin' balls in ET22 (FoxDot) - https://www.youtube.com/watch?v=fBGPkJUaNig
 ...
 
 
