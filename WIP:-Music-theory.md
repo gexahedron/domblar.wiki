@@ -2,4 +2,7 @@ According to the current state of code : ) (so, this document is also some kind 
 
 1. "notes"
 We fix the possible frequency values. Right now it's an n-EDO, n >= 9 and to infinity.
-2. 
+2. "scale"
+The idea is that we don't need all of the notes at once. We treat the "notes" as being chromatic/hyperchromatic, and "scale" as being "diatonic".
+3.1. "beats" and "subbeats"
+3.2. "chords" and "chord progressions"
