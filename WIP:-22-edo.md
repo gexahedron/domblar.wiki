@@ -46,7 +46,7 @@ some music for inspiration maybe
 
 
 
-My code can produce:
+My code can produce MOS scales:
 * 5 notes
 * * Orwell[5] - 55255
 * * Superpyth[5] - pentatonic - 45454
@@ -90,7 +90,7 @@ more (all of them are from 11 edo):
 * * 11 edo - (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2)
 * * https://en.xen.wiki/w/11edo_modes
 
-So, the code can produce all of useful scales
+So, the code can produce all of useful MOS scales
 
 TODO:
 * how do I actually use this?
