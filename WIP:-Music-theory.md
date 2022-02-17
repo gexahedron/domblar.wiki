@@ -3,11 +3,11 @@ According to the current state of code : ) (so, this document is also some kind 
 1. "notes"
 We fix the possible frequency values. Right now it's an n-EDO, n >= 9 and to infinity.
 2. "scale"
-The idea is that we don't need all of the notes at once. We treat the "notes" as being chromatic/hyperchromatic, and "scale" as being "diatonic".
+The idea is that we don't need all of the notes at once. We treat the "notes" as being chromatic/hyperchromatic, and "scale" as being "diatonic". Also, "scale" has "tonic".
 3. 1. "beats" and "subbeats"
    2. "chords" and "chord progressions"
 4. "modulation"
 5. "melody"
 6. "rhythm"
-7. "percussion"
-8. "timbre"
+7. "timbre"
+8. "percussion"
