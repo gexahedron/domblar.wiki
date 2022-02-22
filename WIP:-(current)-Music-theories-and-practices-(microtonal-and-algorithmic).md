@@ -1,7 +1,7 @@
 According to the current state of code : ) (so, this document is also some kind of a "documentation" of the code)
 
-1. "notes"
-We fix the possible frequency values. Right now it's an n-EDO, n >= 9 and to infinity.
+1. "tuning/temperament"
+We fix the possible frequency values. Right now it's an n-EDO, n >= 9 and to infinity. TODO: JI, well-temperaments, MOS scales, hexany/dekany/eikosany, Bohlen-Pierce scale, ...
 2. "scale"
 The idea is that we don't need all of the notes at once. We treat the "notes" as being chromatic/hyperchromatic, and "scale" as being "diatonic". Also, "scale" has "tonic".
 3. 1. "beats" and "subbeats"
