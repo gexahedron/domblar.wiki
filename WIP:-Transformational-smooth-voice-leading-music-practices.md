@@ -4,4 +4,4 @@ Operations in 12edo:
 - dim <-> dom7no5
 - dom7no5 <-> min
 - maj <-> min
-- functional (tonal) harmony
+- (functional) tonal harmony
